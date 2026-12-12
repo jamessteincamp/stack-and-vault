@@ -1,6 +1,6 @@
 # Teammate Stack — a template
 
-> This folder is a copy of the [teammate-stack](https://github.com/jamessteincamp/teammate-stack) template, included so that Stack and Vault is one clone. The original repository is canonical for the stack on its own; improvements to the stack itself belong there. How the stack fits with the vault is in `../docs/the-contract.md`.
+> This folder is a copy of the [teammate-stack](https://github.com/jamessteincamp/teammate-stack-template) template, included so that Stack and Vault is one clone. The original repository is canonical for the stack on its own; improvements to the stack itself belong there. How the stack fits with the vault is in `../docs/the-contract.md`.
 
 A *teammate stack* is a small set of plain-text files that tell an AI collaborator who you are, how you sound, how you want to be worked with, and what it’s allowed to touch. You write it once, point the AI at it at the start of every session, and stop re-explaining yourself.
 

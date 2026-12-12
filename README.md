@@ -12,7 +12,7 @@ It has three layers, and the point of the repository is how they fit together:
 
 The folders are numbered so the sidebar sorts them in the order the work happens — capture, think, organize, log, cite — rather than alphabetically. The tools match folders by stage, so if you prefer plain names they still work.
 
-The stack is a copy of the [teammate-stack](https://github.com/jamessteincamp/teammate-stack) template. The vault is a Zettelkasten with a wiki on top, built to be read by a person in [Obsidian](https://obsidian.md) and by an assistant through its own `CLAUDE.md`. The contract between the two, which one wins when they disagree and why, is in `docs/the-contract.md`.
+The stack is a copy of the [teammate-stack](https://github.com/jamessteincamp/teammate-stack-template) template. The vault is a Zettelkasten with a wiki on top, built to be read by a person in [Obsidian](https://obsidian.md) and by an assistant through its own `CLAUDE.md`. The contract between the two, which one wins when they disagree and why, is in `docs/the-contract.md`.
 
 ## The problem it solves
 
@@ -70,6 +70,6 @@ This is an early, working version, shared to get feedback. It was extracted from
 
 Two licenses, split by what the thing is.
 
-**The text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — the documentation, the stack template, the vault templates and maps, and the example vault. Adapt it freely, including commercially; keep the attribution. The full text is in `LICENSE` at the root. `stack/` arrived under the same license, being a copy of [teammate-stack](https://github.com/jamessteincamp/teammate-stack).
+**The text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — the documentation, the stack template, the vault templates and maps, and the example vault. Adapt it freely, including commercially; keep the attribution. The full text is in `LICENSE` at the root. `stack/` arrived under the same license, being a copy of [teammate-stack](https://github.com/jamessteincamp/teammate-stack-template).
 
 **The scripts in `tools/` are [MIT](https://opensource.org/licenses/MIT)**, with the text in `tools/LICENSE`. Creative Commons licenses are not meant for software — no patent grant, no warranty disclaimer — and MIT is what lets you drop `vault_check.py` into your own project without stopping to work out how one credits a linter.
